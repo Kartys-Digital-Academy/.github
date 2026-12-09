@@ -12,13 +12,8 @@ Website: [www.kartys.co.in](https://www.kartys.co.in)
 - Publish the **I-Code & create** textbook series for Class 1 to 8
 - Build affordable, offline-first software for schools
 
-## Open-source tools for teachers
-| Repository | Purpose |
-|---|---|
-| [kartys-ct-activities](https://github.com/Kartys-Digital-Academy/kartys-ct-activities) | Free computational thinking and AI activities with printable worksheets |
-| [kartys-arduino-lab-starter](https://github.com/Kartys-Digital-Academy/kartys-arduino-lab-starter) | 10 tested Arduino projects for school labs |
-| [kartys-id-card-generator](https://github.com/Kartys-Digital-Academy/kartys-id-card-generator) | Offline school ID card generator |
-| [kartys-timetable-scheduler](https://github.com/Kartys-Digital-Academy/kartys-timetable-scheduler) | Clash-free school timetable generator |
+## Tools for teachers
+We build free classroom tools: computational thinking and AI activities with printable worksheets, an Arduino starter pack for school labs, a school ID card generator and a timetable scheduler. They are not public for now; please contact us at [www.kartys.co.in](https://www.kartys.co.in).
 
 ## Principles
 Child safety and privacy first. No student data in open-source projects. Free for classroom use. Original work, with credit for every third-party part.
