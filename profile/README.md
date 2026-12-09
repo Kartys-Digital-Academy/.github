@@ -2,6 +2,8 @@
 
 **AI, coding and robotics education for schools in Northeast India.** A product of CalistaKartys EdTech Private Limited, Dimapur, Nagaland.
 
+Made by **Sagar Ramula**: Software Engineering, UI/UX and System Architecture.
+
 Website: [www.kartys.co.in](https://www.kartys.co.in)
 
 ## What we do
